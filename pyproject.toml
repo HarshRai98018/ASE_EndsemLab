@@ -1,0 +1,5 @@
+[project]
+name = "ase-python-example"
+version = "0.1.0"
+description = " Python project with unit tests and GitHub Actions CI"
+requires-python = ">=3.10"
